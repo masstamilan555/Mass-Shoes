@@ -1,0 +1,96 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Palanquin:wght@100;200;300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Palanquin:wght@100;200;300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar styles */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #FF6452; /* Using the color defined in Tailwind config */
+}
+
+::-webkit-scrollbar-track {
+  background-color: rgb(216, 226, 235); /* Using black color */
+  width: 50px;
+}
+img{
+  user-drag: none;
+  -webkit-user-drag: none;
+  user-select: none;
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  transition: 0.3s;
+}
+
+@layer components {
+  .max-container {
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+
+  .input {
+    @apply text-base leading-normal text-slate-gray pl-5 outline-none border;
+    /* Add responsive utilities */
+    @apply sm:text-base sm:leading-normal sm:pl-5 sm:border;
+  }
+}
+
+@layer utilities {
+  .padding {
+    @apply px-8 py-12;
+    /* Add responsive utilities */
+    @apply sm:px-8 sm:py-12;
+  }
+
+  .padding-x {
+    @apply px-8;
+    /* Add responsive utilities */
+    @apply sm:px-8;
+  }
+
+  .padding-y {
+    @apply py-12;
+    /* Add responsive utilities */
+    @apply sm:py-12;
+  }
+
+  .padding-l {
+    @apply pl-8;
+    /* Add responsive utilities */
+    @apply sm:pl-8;
+  }
+
+  .padding-r {
+    @apply pr-8;
+    /* Add responsive utilities */
+    @apply sm:pr-8;
+  }
+
+  .padding-t {
+    @apply pt-12;
+    /* Add responsive utilities */
+    @apply sm:pt-12;
+  }
+
+  .padding-b {
+    @apply pb-12;
+    /* Add responsive utilities */
+    @apply sm:pb-12;
+  }
+
+  .info-text {
+    @apply font-montserrat text-slate-gray text-lg leading-7;
+  }
+}
